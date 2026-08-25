@@ -1,0 +1,6 @@
+timestamp,text,clean_text,neg,neu,pos,compound
+2025-05-01T10:00:00,I love this product! It's absolutely fantastic.,I love this product! It's absolutely fantastic.,0.0,0.374,0.626,0.855
+2025-05-01T10:05:00,Not what I expected. Pretty disappointed.,Not what I expected. Pretty disappointed.,0.301,0.388,0.311,0.0258
+2025-05-01T10:10:00,"It's okay, does the job. Nothing special though.","It's okay, does the job. Nothing special though.",0.222,0.591,0.187,-0.092
+2025-05-01T10:15:00,Terrible experience. Would not recommend!,Terrible experience. Would not recommend!,0.647,0.353,0.0,-0.6707
+2025-05-01T10:20:00,Absolutely brilliant. Exceeded my expectations.,Absolutely brilliant. Exceeded my expectations.,0.0,0.494,0.506,0.624

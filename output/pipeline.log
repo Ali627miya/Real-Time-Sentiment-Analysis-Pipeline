@@ -1,0 +1,223 @@
+2025-11-05 16:19:16,018 INFO: Sentiment Analysis Pipeline starting
+2025-11-05 16:19:16,018 INFO: Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-05 16:19:16,018 INFO: Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:19:16,019 INFO: Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:19:16,019 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,019 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,019 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,020 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,020 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,020 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,020 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,021 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,021 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,021 INFO: Processing chunk of 10 records
+2025-11-05 16:19:16,025 INFO: Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:19:16,896 INFO: Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:19:16,896 INFO: Pipeline completed successfully
+2025-11-05 16:28:54,716 | INFO | Starting pipeline
+2025-11-05 16:28:54,716 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-05 16:28:54,716 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:28:54,716 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:28:54,716 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-05 16:28:54,716 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-05 16:28:54,717 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-05 16:28:54,717 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-05 16:28:54,717 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-05 16:28:54,717 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-05 16:28:54,718 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-05 16:28:54,718 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-05 16:28:54,718 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-05 16:28:54,718 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-05 16:28:54,719 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-05 16:28:54,722 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:28:55,341 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:28:55,341 | INFO | Timing (s) | total=0.625 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-05 16:28:55,341 | INFO | Records processed: 100
+2025-11-05 16:29:35,419 | INFO | Starting pipeline
+2025-11-05 16:29:35,419 | INFO | Input: data/sample_stream_large.jsonl
+2025-11-05 16:29:35,419 | INFO | Output CSV: output/results_large.csv
+2025-11-05 16:29:35,419 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:29:35,419 | INFO | Chunk size: 50 | Sleep: 0.0s
+2025-11-05 16:29:35,419 | INFO | Chunk received: 50 records (total so far: 50)
+2025-11-05 16:29:35,421 | INFO | Chunk received: 50 records (total so far: 100)
+2025-11-05 16:29:35,424 | INFO | Saved 100 rows to CSV: output/results_large.csv
+2025-11-05 16:29:35,946 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:29:35,946 | INFO | Timing (s) | total=0.527 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-05 16:29:35,946 | INFO | Records processed: 100
+2025-11-05 16:30:09,043 | INFO | Starting pipeline
+2025-11-05 16:30:09,043 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-05 16:30:09,043 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:30:09,043 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:30:09,043 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-05 16:30:09,043 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-05 16:30:09,043 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-05 16:30:09,044 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-05 16:30:09,044 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-05 16:30:09,044 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-05 16:30:09,044 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-05 16:30:09,045 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-05 16:30:09,045 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-05 16:30:09,045 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-05 16:30:09,045 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-05 16:30:09,049 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:30:09,599 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:30:09,599 | INFO | Timing (s) | total=0.556 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-05 16:30:09,599 | INFO | Records processed: 100
+2025-11-05 16:51:10,633 | INFO | Starting pipeline
+2025-11-05 16:51:10,633 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-05 16:51:10,633 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:51:10,633 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:51:10,633 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-05 16:51:10,634 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-05 16:51:10,635 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-05 16:51:10,636 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-05 16:51:10,636 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-05 16:51:10,637 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-05 16:51:10,637 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-05 16:51:10,638 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-05 16:51:10,639 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-05 16:51:10,641 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-05 16:51:10,642 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-05 16:51:10,647 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-05 16:51:11,485 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-05 16:51:11,485 | INFO | Timing (s) | total=0.851 | ingest≈0.002 | preprocess≈0.002 | analyse≈0.004
+2025-11-05 16:51:11,485 | INFO | Records processed: 100
+2025-11-06 22:04:39,811 | INFO | Starting pipeline
+2025-11-06 22:04:39,812 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-06 22:04:39,812 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-06 22:04:39,812 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-06 22:04:39,812 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-06 22:04:39,812 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-06 22:04:39,813 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-06 22:04:39,814 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-06 22:04:39,814 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-06 22:04:39,814 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-06 22:04:39,815 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-06 22:04:39,815 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-06 22:04:39,816 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-06 22:04:39,816 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-06 22:04:39,817 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-06 22:04:39,822 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-06 22:04:41,028 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-06 22:04:41,028 | INFO | Timing (s) | total=1.216 | ingest≈0.000 | preprocess≈0.001 | analyse≈0.004
+2025-11-06 22:04:41,028 | INFO | Records processed: 100
+2025-11-07 10:22:47,925 | INFO | Starting pipeline
+2025-11-07 10:22:47,925 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-07 10:22:47,925 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 10:22:47,925 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 10:22:47,925 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-07 10:22:47,925 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 10:22:47,926 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 10:22:47,926 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 10:22:47,926 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 10:22:47,927 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 10:22:47,927 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 10:22:47,927 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 10:22:47,927 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 10:22:47,928 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 10:22:47,928 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 10:22:47,931 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 10:22:48,672 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 10:22:48,672 | INFO | Timing (s) | total=0.747 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-07 10:22:48,672 | INFO | Records processed: 100
+2025-11-07 12:09:22,618 | INFO | Starting pipeline
+2025-11-07 12:09:22,619 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-07 12:09:22,619 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 12:09:22,619 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 12:09:22,619 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-07 12:09:22,619 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 12:09:22,620 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 12:09:22,620 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 12:09:22,620 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 12:09:22,621 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 12:09:22,621 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 12:09:22,622 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 12:09:22,622 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 12:09:22,623 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 12:09:22,623 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 12:09:22,628 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 12:09:23,312 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 12:09:23,312 | INFO | Timing (s) | total=0.693 | ingest≈0.001 | preprocess≈0.001 | analyse≈0.003
+2025-11-07 12:09:23,312 | INFO | Records processed: 100
+2025-11-07 13:32:25,116 | INFO | Starting pipeline
+2025-11-07 13:32:25,116 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-07 13:32:25,116 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 13:32:25,116 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 13:32:25,116 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-07 13:32:25,116 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 13:32:25,117 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 13:32:25,117 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 13:32:25,118 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 13:32:25,118 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 13:32:25,118 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 13:32:25,119 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 13:32:25,119 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 13:32:25,119 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 13:32:25,119 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 13:32:25,123 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 13:32:25,856 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 13:32:25,856 | INFO | Timing (s) | total=0.740 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-07 13:32:25,856 | INFO | Records processed: 100
+2025-11-07 14:12:57,381 | INFO | Starting pipeline
+2025-11-07 14:12:57,382 | INFO | Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl
+2025-11-07 14:12:57,382 | INFO | Output CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 14:12:57,382 | INFO | Plots dir: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 14:12:57,382 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-07 14:12:57,382 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 14:12:57,382 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 14:12:57,383 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 14:12:57,383 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 14:12:57,383 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 14:12:57,384 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 14:12:57,384 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 14:12:57,384 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 14:12:57,385 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 14:12:57,385 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 14:12:57,389 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 14:12:58,176 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 14:12:58,176 | INFO | Timing (s) | total=0.795 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.002
+2025-11-07 14:12:58,177 | INFO | Records processed: 100
+2025-11-07 14:13:26,653 | INFO | Starting pipeline
+2025-11-07 14:13:26,654 | INFO | Input: data/sample_stream.jsonl
+2025-11-07 14:13:26,654 | INFO | Output CSV: output/results.csv
+2025-11-07 14:13:26,654 | INFO | Plots dir: output/plots
+2025-11-07 14:13:26,654 | INFO | Chunk size: 10 | Sleep: 0.0s
+2025-11-07 14:13:26,654 | INFO | Chunk received: 5 records (total so far: 5)
+2025-11-07 14:13:26,657 | INFO | Saved 5 rows to CSV: output/results.csv
+2025-11-07 14:13:27,220 | INFO | Plots saved to: output/plots
+2025-11-07 14:13:27,220 | INFO | Timing (s) | total=0.566 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.000
+2025-11-07 14:13:27,220 | INFO | Records processed: 5
+2025-11-07 15:08:30,623 | INFO | Starting pipeline - Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl, Output: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv, Plots: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots, Chunk: 10, Sleep: 0.0s
+2025-11-07 15:08:30,623 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 15:08:30,624 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 15:08:30,624 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 15:08:30,624 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 15:08:30,625 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 15:08:30,625 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 15:08:30,625 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 15:08:30,626 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 15:08:30,626 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 15:08:30,626 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 15:08:30,634 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 15:08:32,438 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 15:08:32,438 | INFO | Timing (s) | total=1.815 | ingest≈0.000 | preprocess≈0.000 | analyse≈0.003 | Records: 100
+2025-11-07 22:39:04,580 | INFO | Starting pipeline - Input: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../data/sample_stream_large.jsonl, Output: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv, Plots: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots, Chunk: 10, Sleep: 0.0s
+2025-11-07 22:39:04,581 | INFO | Chunk received: 10 records (total so far: 10)
+2025-11-07 22:39:04,582 | INFO | Chunk received: 10 records (total so far: 20)
+2025-11-07 22:39:04,582 | INFO | Chunk received: 10 records (total so far: 30)
+2025-11-07 22:39:04,582 | INFO | Chunk received: 10 records (total so far: 40)
+2025-11-07 22:39:04,582 | INFO | Chunk received: 10 records (total so far: 50)
+2025-11-07 22:39:04,583 | INFO | Chunk received: 10 records (total so far: 60)
+2025-11-07 22:39:04,583 | INFO | Chunk received: 10 records (total so far: 70)
+2025-11-07 22:39:04,583 | INFO | Chunk received: 10 records (total so far: 80)
+2025-11-07 22:39:04,584 | INFO | Chunk received: 10 records (total so far: 90)
+2025-11-07 22:39:04,584 | INFO | Chunk received: 10 records (total so far: 100)
+2025-11-07 22:39:04,590 | INFO | Sentiment Summary: Mean=0.174, Median=0.071
+2025-11-07 22:39:04,590 | INFO | Sentiment Distribution: Positive=51, Negative=16, Neutral=33
+2025-11-07 22:39:04,594 | INFO | Saved 100 rows to CSV: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/results_large.csv
+2025-11-07 22:39:05,036 | INFO | Histogram plot created successfully
+2025-11-07 22:39:05,239 | INFO | Time series plot created successfully
+2025-11-07 22:39:05,239 | INFO | Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/scripts/../output/plots
+2025-11-07 22:39:05,239 | INFO | Timing (s) | total=0.658 | ingest=0.000 | preprocess=0.000 | analyse=0.003 | viz=0.655 | Records: 100
+2025-11-07 22:39:05,239 | INFO | Average processing time per record: 6.58ms

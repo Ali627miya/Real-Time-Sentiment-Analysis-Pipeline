@@ -1,0 +1,13 @@
+2025-11-05 15:04:31,769 INFO: Sentiment Analysis Pipeline
+2025-11-05 15:04:31,769 INFO: Input file: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/data/sample_stream_large.jsonl
+2025-11-05 15:04:31,769 INFO: Output file: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/output/results_large.csv
+2025-11-05 15:04:31,769 INFO: Chunk size: 50
+2025-11-05 15:04:31,769 INFO: Starting sentiment analysis pipeline
+2025-11-05 15:04:31,769 INFO: Processing data from: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/data/sample_stream_large.jsonl
+2025-11-05 15:04:31,770 INFO: Processing chunk of 50 records
+2025-11-05 15:04:31,771 INFO: Processing chunk of 50 records
+2025-11-05 15:04:31,772 INFO: Saving 100 results to CSV
+2025-11-05 15:04:31,775 INFO: Results saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/output/results_large.csv
+2025-11-05 15:04:31,775 INFO: Creating visualization plots
+2025-11-05 15:04:32,541 INFO: Plots saved to: /Users/alimiyagilani/Downloads/sentiment_pipeline_assignment-3/output/plots
+2025-11-05 15:04:32,541 INFO: Pipeline completed successfully!

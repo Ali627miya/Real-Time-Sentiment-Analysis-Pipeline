@@ -1,0 +1,101 @@
+timestamp,text,clean_text,neg,neu,pos,compound
+2025-05-01T09:02:00,You might agree that I'm not impressed with the packaging.,You might agree that I'm not impressed with the packaging.,0.196,0.613,0.192,-0.0139
+2025-05-01T09:06:00,Recently I noticed the update made the experience much smoother.,Recently I noticed the update made the experience much smoother.,0.0,1.0,0.0,0.0
+2025-05-01T09:07:00,I'm not sure if I didn't expect to like it this much.,I'm not sure if I didn't expect to like it this much.,0.289,0.711,0.0,-0.4717
+2025-05-01T09:11:00,To be honest I didn't expect to like it this much.,To be honest I didn't expect to like it this much.,0.146,0.625,0.229,0.2937
+2025-05-01T09:14:00,There's a reason why the update made the experience much smoother.,There's a reason why the update made the experience much smoother.,0.0,1.0,0.0,0.0
+2025-05-01T09:18:00,One thing I've seen it lacks basic features that should be standard.,One thing I've seen it lacks basic features that should be standard.,0.0,1.0,0.0,0.0
+2025-05-01T09:21:00,Sometimes it's overpriced for what it actually delivers.,Sometimes it's overpriced for what it actually delivers.,0.0,1.0,0.0,0.0
+2025-05-01T09:25:00,There's no doubt that it's one of the better options available right now.,There's no doubt that it's one of the better options available right now.,0.0,0.687,0.313,0.6136
+2025-05-01T09:30:00,Lately I'm not impressed with the packaging.,Lately I'm not impressed with the packaging.,0.299,0.701,0.0,-0.3724
+2025-05-01T09:34:00,Sometimes nothing works as advertised and it's frustrating.,Sometimes nothing works as advertised and it's frustrating.,0.293,0.707,0.0,-0.4404
+2025-05-01T09:36:00,You might agree that it's one of the better options available right now.,You might agree that it's one of the better options available right now.,0.0,0.671,0.329,0.6597
+2025-05-01T09:38:00,I feel like the interface is confusing and cluttered.,I feel like the interface is confusing and cluttered.,0.167,0.614,0.219,0.1531
+2025-05-01T09:41:00,I feel like this kind of quality is rare these days.,I feel like this kind of quality is rare these days.,0.0,0.8,0.2,0.3612
+2025-05-01T09:43:00,Lately the website could use a major redesign.,Lately the website could use a major redesign.,0.0,1.0,0.0,0.0
+2025-05-01T09:44:00,There's no doubt that the update made the experience much smoother.,There's no doubt that the update made the experience much smoother.,0.0,0.826,0.174,0.2755
+2025-05-01T09:49:00,Honestly nothing works as advertised and it's frustrating.,Honestly nothing works as advertised and it's frustrating.,0.244,0.504,0.252,0.0258
+2025-05-01T09:54:00,Recently I noticed the interface is confusing and cluttered.,Recently I noticed the interface is confusing and cluttered.,0.192,0.808,0.0,-0.2263
+2025-05-01T09:55:00,There's no doubt that support was quick and helpful when I had an issue.,There's no doubt that support was quick and helpful when I had an issue.,0.0,0.591,0.409,0.7657
+2025-05-01T09:58:00,People often say this kind of quality is rare these days.,People often say this kind of quality is rare these days.,0.0,1.0,0.0,0.0
+2025-05-01T09:59:00,In my opinion it's overpriced for what it actually delivers.,In my opinion it's overpriced for what it actually delivers.,0.0,1.0,0.0,0.0
+2025-05-01T10:00:00,Recently I noticed there's real value in what's being offered here.,Recently I noticed there's real value in what's being offered here.,0.0,0.806,0.194,0.34
+2025-05-01T10:05:00,To be honest support was quick and helpful when I had an issue.,To be honest support was quick and helpful when I had an issue.,0.0,0.532,0.468,0.8316
+2025-05-01T10:09:00,There's no doubt that nothing works as advertised and it's frustrating.,There's no doubt that nothing works as advertised and it's frustrating.,0.207,0.642,0.151,-0.1999
+2025-05-01T10:14:00,Lately the update made the experience much smoother.,Lately the update made the experience much smoother.,0.0,1.0,0.0,0.0
+2025-05-01T10:19:00,Have you noticed that it lacks basic features that should be standard.,Have you noticed that it lacks basic features that should be standard.,0.0,1.0,0.0,0.0
+2025-05-01T10:21:00,There's no doubt that the instructions were clear and easy to follow.,There's no doubt that the instructions were clear and easy to follow.,0.0,0.542,0.458,0.7657
+2025-05-01T10:22:00,I think it's one of the better options available right now.,I think it's one of the better options available right now.,0.0,0.775,0.225,0.4404
+2025-05-01T10:27:00,Lately it's one of the better options available right now.,Lately it's one of the better options available right now.,0.0,0.756,0.244,0.4404
+2025-05-01T10:28:00,Sometimes the website could use a major redesign.,Sometimes the website could use a major redesign.,0.0,1.0,0.0,0.0
+2025-05-01T10:30:00,Recently I noticed this service exceeded my expectations in every way.,Recently I noticed this service exceeded my expectations in every way.,0.0,1.0,0.0,0.0
+2025-05-01T10:31:00,To be honest this service exceeded my expectations in every way.,To be honest this service exceeded my expectations in every way.,0.0,0.752,0.248,0.5106
+2025-05-01T10:36:00,Recently I noticed the product feels rushed and unpolished.,Recently I noticed the product feels rushed and unpolished.,0.0,1.0,0.0,0.0
+2025-05-01T10:37:00,To be honest it feels like a beta version released too soon.,To be honest it feels like a beta version released too soon.,0.0,0.633,0.367,0.7003
+2025-05-01T10:39:00,I'm not sure if performance has been inconsistent since the last patch.,I'm not sure if performance has been inconsistent since the last patch.,0.151,0.849,0.0,-0.2411
+2025-05-01T10:43:00,It's important to note that the update made the experience much smoother.,It's important to note that the update made the experience much smoother.,0.0,0.859,0.141,0.2023
+2025-05-01T10:44:00,There's a reason why I'm already seeing improvements after just one use.,There's a reason why I'm already seeing improvements after just one use.,0.0,0.827,0.173,0.3182
+2025-05-01T10:49:00,To be honest the product feels rushed and unpolished.,To be honest the product feels rushed and unpolished.,0.0,0.708,0.292,0.5106
+2025-05-01T10:51:00,Recently I noticed it's overpriced for what it actually delivers.,Recently I noticed it's overpriced for what it actually delivers.,0.0,1.0,0.0,0.0
+2025-05-01T10:56:00,There's a reason why the instructions were clear and easy to follow.,There's a reason why the instructions were clear and easy to follow.,0.0,0.645,0.355,0.6705
+2025-05-01T11:01:00,Have you noticed that the design is sleek but not very intuitive.,Have you noticed that the design is sleek but not very intuitive.,0.0,1.0,0.0,0.0
+2025-05-01T11:02:00,To be honest nothing works as advertised and it's frustrating.,To be honest nothing works as advertised and it's frustrating.,0.204,0.563,0.232,0.1027
+2025-05-01T11:07:00,To be honest it's one of the better options available right now.,To be honest it's one of the better options available right now.,0.0,0.617,0.383,0.7351
+2025-05-01T11:08:00,You might agree that it feels like a beta version released too soon.,You might agree that it feels like a beta version released too soon.,0.0,0.688,0.312,0.6124
+2025-05-01T11:12:00,I feel like performance has been inconsistent since the last patch.,I feel like performance has been inconsistent since the last patch.,0.0,0.8,0.2,0.3612
+2025-05-01T11:17:00,To be honest it's overpriced for what it actually delivers.,To be honest it's overpriced for what it actually delivers.,0.0,0.732,0.268,0.5106
+2025-05-01T11:22:00,Recently I noticed everything worked right out of the box.,Recently I noticed everything worked right out of the box.,0.0,1.0,0.0,0.0
+2025-05-01T11:27:00,There's a reason why the interface is confusing and cluttered.,There's a reason why the interface is confusing and cluttered.,0.174,0.826,0.0,-0.2263
+2025-05-01T11:30:00,Sometimes there's real value in what's being offered here.,Sometimes there's real value in what's being offered here.,0.0,0.769,0.231,0.34
+2025-05-01T11:33:00,There's no doubt that the interface is confusing and cluttered.,There's no doubt that the interface is confusing and cluttered.,0.158,0.666,0.176,0.0541
+2025-05-01T11:35:00,You might agree that the design is sleek but not very intuitive.,You might agree that the design is sleek but not very intuitive.,0.0,0.863,0.137,0.1901
+2025-05-01T11:38:00,In my opinion there's real value in what's being offered here.,In my opinion there's real value in what's being offered here.,0.0,0.806,0.194,0.34
+2025-05-01T11:40:00,Recently I noticed support was quick and helpful when I had an issue.,Recently I noticed support was quick and helpful when I had an issue.,0.0,0.667,0.333,0.6705
+2025-05-01T11:43:00,People often say performance has been inconsistent since the last patch.,People often say performance has been inconsistent since the last patch.,0.0,1.0,0.0,0.0
+2025-05-01T11:47:00,Sometimes this kind of quality is rare these days.,Sometimes this kind of quality is rare these days.,0.0,1.0,0.0,0.0
+2025-05-01T11:49:00,People often say the product feels rushed and unpolished.,People often say the product feels rushed and unpolished.,0.0,1.0,0.0,0.0
+2025-05-01T11:52:00,Lately I'm already seeing improvements after just one use.,Lately I'm already seeing improvements after just one use.,0.0,0.777,0.223,0.3182
+2025-05-01T11:56:00,I think the interface is confusing and cluttered.,I think the interface is confusing and cluttered.,0.213,0.787,0.0,-0.2263
+2025-05-01T11:59:00,I'm not sure if I'm already seeing improvements after just one use.,I'm not sure if I'm already seeing improvements after just one use.,0.138,0.701,0.161,0.0869
+2025-05-01T12:00:00,Sometimes the interface is confusing and cluttered.,Sometimes the interface is confusing and cluttered.,0.241,0.759,0.0,-0.2263
+2025-05-01T12:01:00,You might agree that it's overpriced for what it actually delivers.,You might agree that it's overpriced for what it actually delivers.,0.0,0.8,0.2,0.3612
+2025-05-01T12:05:00,You might agree that the update made the experience much smoother.,You might agree that the update made the experience much smoother.,0.0,0.8,0.2,0.3612
+2025-05-01T12:10:00,I feel like there's real value in what's being offered here.,I feel like there's real value in what's being offered here.,0.0,0.647,0.353,0.5994
+2025-05-01T12:15:00,I feel like the product feels rushed and unpolished.,I feel like the product feels rushed and unpolished.,0.0,0.762,0.238,0.3612
+2025-05-01T12:16:00,I think there's real value in what's being offered here.,I think there's real value in what's being offered here.,0.0,0.789,0.211,0.34
+2025-05-01T12:17:00,I think nothing works as advertised and it's frustrating.,I think nothing works as advertised and it's frustrating.,0.266,0.734,0.0,-0.4404
+2025-05-01T12:22:00,I feel like I didn't expect to like it this much.,I feel like I didn't expect to like it this much.,0.155,0.661,0.184,0.1002
+2025-05-01T12:24:00,Honestly it lacks basic features that should be standard.,Honestly it lacks basic features that should be standard.,0.0,0.727,0.273,0.4588
+2025-05-01T12:29:00,Recently I noticed I'm not impressed with the packaging.,Recently I noticed I'm not impressed with the packaging.,0.242,0.758,0.0,-0.3724
+2025-05-01T12:32:00,There's a reason why nothing works as advertised and it's frustrating.,There's a reason why nothing works as advertised and it's frustrating.,0.225,0.775,0.0,-0.4404
+2025-05-01T12:34:00,People often say the instructions were clear and easy to follow.,People often say the instructions were clear and easy to follow.,0.0,0.621,0.379,0.6705
+2025-05-01T12:37:00,In recent times the design is sleek but not very intuitive.,In recent times the design is sleek but not very intuitive.,0.0,1.0,0.0,0.0
+2025-05-01T12:38:00,People often say this service exceeded my expectations in every way.,People often say this service exceeded my expectations in every way.,0.0,1.0,0.0,0.0
+2025-05-01T12:40:00,One thing I've seen this service exceeded my expectations in every way.,One thing I've seen this service exceeded my expectations in every way.,0.0,1.0,0.0,0.0
+2025-05-01T12:43:00,In recent times the update made the experience much smoother.,In recent times the update made the experience much smoother.,0.0,1.0,0.0,0.0
+2025-05-01T12:46:00,One thing I've seen everything worked right out of the box.,One thing I've seen everything worked right out of the box.,0.0,1.0,0.0,0.0
+2025-05-01T12:48:00,It's important to note that it's one of the better options available right now.,It's important to note that it's one of the better options available right now.,0.0,0.719,0.281,0.5719
+2025-05-01T12:52:00,Recently I noticed nothing works as advertised and it's frustrating.,Recently I noticed nothing works as advertised and it's frustrating.,0.244,0.756,0.0,-0.4404
+2025-05-01T12:57:00,I feel like it's one of the better options available right now.,I feel like it's one of the better options available right now.,0.0,0.649,0.351,0.6597
+2025-05-01T13:00:00,Have you noticed that the product feels rushed and unpolished.,Have you noticed that the product feels rushed and unpolished.,0.0,1.0,0.0,0.0
+2025-05-01T13:05:00,In my opinion the instructions were clear and easy to follow.,In my opinion the instructions were clear and easy to follow.,0.0,0.621,0.379,0.6705
+2025-05-01T13:10:00,To be honest this kind of quality is rare these days.,To be honest this kind of quality is rare these days.,0.0,0.752,0.248,0.5106
+2025-05-01T13:11:00,In my opinion support was quick and helpful when I had an issue.,In my opinion support was quick and helpful when I had an issue.,0.0,0.667,0.333,0.6705
+2025-05-01T13:16:00,To be honest the interface is confusing and cluttered.,To be honest the interface is confusing and cluttered.,0.156,0.574,0.27,0.34
+2025-05-01T13:19:00,Recently I noticed it's one of the better options available right now.,Recently I noticed it's one of the better options available right now.,0.0,0.791,0.209,0.4404
+2025-05-01T13:20:00,One thing I've seen performance has been inconsistent since the last patch.,One thing I've seen performance has been inconsistent since the last patch.,0.0,1.0,0.0,0.0
+2025-05-01T13:22:00,Recently I noticed this kind of quality is rare these days.,Recently I noticed this kind of quality is rare these days.,0.0,1.0,0.0,0.0
+2025-05-01T13:25:00,There's no doubt that I didn't expect to like it this much.,There's no doubt that I didn't expect to like it this much.,0.148,0.703,0.148,0.0
+2025-05-01T13:26:00,In recent times everything worked right out of the box.,In recent times everything worked right out of the box.,0.0,1.0,0.0,0.0
+2025-05-01T13:27:00,It's important to note that this kind of quality is rare these days.,It's important to note that this kind of quality is rare these days.,0.0,0.87,0.13,0.2023
+2025-05-01T13:32:00,I'm not sure if everything worked right out of the box.,I'm not sure if everything worked right out of the box.,0.164,0.836,0.0,-0.2411
+2025-05-01T13:34:00,Lately it lacks basic features that should be standard.,Lately it lacks basic features that should be standard.,0.0,1.0,0.0,0.0
+2025-05-01T13:37:00,People often say the website could use a major redesign.,People often say the website could use a major redesign.,0.0,1.0,0.0,0.0
+2025-05-01T13:40:00,There's a reason why it's overpriced for what it actually delivers.,There's a reason why it's overpriced for what it actually delivers.,0.0,1.0,0.0,0.0
+2025-05-01T13:45:00,I feel like the instructions were clear and easy to follow.,I feel like the instructions were clear and easy to follow.,0.0,0.5,0.5,0.7906
+2025-05-01T13:47:00,There's no doubt that this service exceeded my expectations in every way.,There's no doubt that this service exceeded my expectations in every way.,0.0,0.839,0.161,0.2755
+2025-05-01T13:50:00,People often say the interface is confusing and cluttered.,People often say the interface is confusing and cluttered.,0.192,0.808,0.0,-0.2263
+2025-05-01T13:52:00,People often say I'm already seeing improvements after just one use.,People often say I'm already seeing improvements after just one use.,0.0,0.813,0.187,0.3182
+2025-05-01T13:55:00,You might agree that this service exceeded my expectations in every way.,You might agree that this service exceeded my expectations in every way.,0.0,0.815,0.185,0.3612
+2025-05-01T14:00:00,I'm not sure if the interface is confusing and cluttered.,I'm not sure if the interface is confusing and cluttered.,0.326,0.674,0.0,-0.4333
+2025-05-01T14:04:00,In recent times there's real value in what's being offered here.,In recent times there's real value in what's being offered here.,0.0,0.806,0.194,0.34
